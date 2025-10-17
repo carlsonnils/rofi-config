@@ -1,0 +1,12 @@
+/* configuration {
+    font: "Sono";
+} */
+
+configuration {
+    modes: "drun";
+}
+
+// @theme "squared.rasi"
+// @theme "spotlight-dark.rasi"
+// @theme "arthur.rasi"
+
